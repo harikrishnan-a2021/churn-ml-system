@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+
+# Processed data artifacts
+data/processed/X_*.npy
+data/processed/y_*.npy
+
+# OS files
+.DS_Store
+
