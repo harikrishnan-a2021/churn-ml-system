@@ -1,4 +1,4 @@
-#  Churn Prediction ML System (Production-Ready)
+# Churn Prediction ML System (End-to-End, Cloud-Deployed)
 
 An end-to-end Machine Learning system for predicting customer churn, covering the complete ML lifecycle — from data ingestion and model training to API serving, containerization, and cloud deployment on **Google Cloud Run**.
 
