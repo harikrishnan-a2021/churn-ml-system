@@ -8,6 +8,32 @@ __pycache__/
 
 # MLflow
 mlruns/
+mlflow.db
+
+# Trained models & data artifacts
+*.pkl
+*.npy
+data/processed/
+
+# Build & test artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# OS files
+.DS_Store
+# Virtual environments
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
 
 # Processed data artifacts
 data/processed/X_*.npy
